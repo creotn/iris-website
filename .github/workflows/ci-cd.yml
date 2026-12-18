@@ -15,6 +15,7 @@ env:
   PROJECT_NAME: iris-app
   CONTAINER_REGISTRY: ${{ secrets.AWS_REGISTRY_URL }}
   AWS_REGION: us-east-2
+  BUILDX_NO_DEFAULT_ATTESTATIONS: 1
 
 jobs:
 
